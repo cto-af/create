@@ -3,6 +3,7 @@
 /** @import {TypeDocOptions} from 'typedoc' */
 /** @type {TypeDocOptions} */
 module.exports = {
+  tsconfig: 'src/tsconfig.json',
   entryPoints: ['src/index.ts'],
   out: 'docs',
   cleanOutputDir: true,

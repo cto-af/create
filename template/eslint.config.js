@@ -7,11 +7,16 @@ import markdown from '@cto.af/eslint-config/markdown.js';
 import ts from '@cto.af/eslint-config/ts.js';
 
 export default defineConfig(
-  globalIgnores(['lib/**']),
+  globalIgnores(['.build/**', 'lib/**', 'docs/**']),
   es6,
   ts,
   jsdoc,
   json,
+  {
+    files: ['tsconfig.base.json'],
+    language: 'json/jsonc',
+    languageOptions: {allowTrailingCommas: true},
+  },
   jts,
   markdown
 );

@@ -30,6 +30,7 @@ await scaffold({
   templates,
   data: {
     author,
+    year: String(new Date().getFullYear()),
     base,
     email,
     login,
@@ -41,8 +42,11 @@ await scaffold({
 
 if (!args.includes('--noexec')) {
   const v = {verbose: 'full'};
+  // Install the local dependency imported by .ncurc.js first.
+  await $(v)`pnpm install`;
   await $(v)`ncu -u`;
   await $(v)`pnpm install`;
+  await $(v)`pnpm audit`;
   await $(v)`npm run build`;
   if (!args.includes('--nogit')) {
     await $(v)`git init .`;

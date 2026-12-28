@@ -1,0 +1,7 @@
+minimumReleaseAgeExclude:
+  - "@cto.af/ncurc@0.0.4"
+  - glob@15.0.17
+overrides:
+  "micromark-extension-math@3.1.0>katex": ~0.19.4
+  glob: ~15.0.17
+  minimatch: 11.0.28

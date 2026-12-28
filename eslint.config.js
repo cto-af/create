@@ -7,11 +7,16 @@ export default defineConfig(
   es6,
   ts,
   {
+    files: ['template/tsconfig.base.json'],
+    language: 'json/jsonc',
+    languageOptions: {allowTrailingCommas: true},
+  },
+  {
     files: [
-      'template/**',
-      'test/**',
+      'template/**/*',
     ],
     rules: {
+      'jsdoc/imports-as-dependencies': 'off',
       'n/no-missing-import': 'off',
     },
   }
