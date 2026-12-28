@@ -1,6 +1,6 @@
 {
   "name": "@cto.af/create",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "Create a @cto.af-style project",
   "bin": {
     "create": "index.js"
