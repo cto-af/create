@@ -1,4 +1,7 @@
+.pnpm-store/
+.cert/
 coverage/
 docs/
 lib/
 node_modules/
+.build/

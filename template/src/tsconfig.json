@@ -1,0 +1,11 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "declaration": true,
+    "declarationMap": false,
+    "outDir": "../lib",
+    "tsBuildInfoFile": "../.build/src.tsbuildinfo"
+  },
+  "include": ["**/*.ts"]
+}

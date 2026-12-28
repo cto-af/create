@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/devcontainers/spec/refs/heads/main/schemas/devContainer.schema.json",
+  "name": "Node.js",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "js/ts.experimental.useTsgo": true,
+        "typescript.native-preview.tsdk": "/workspaces/create/node_modules/@typescript/native-preview"
+      },
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "editorconfig.editorconfig",
+        "connor4312.nodejs-testing",
+        "typescriptteam.native-preview"
+      ]
+    }
+  },
+  "postCreateCommand": "sudo npm install -g npm-check-updates"
+}
